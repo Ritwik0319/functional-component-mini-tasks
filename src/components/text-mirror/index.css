@@ -1,0 +1,91 @@
+.text-mirror {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(168, 237, 234, 0.3);
+  color: #333;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.text-mirror h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+  font-weight: 700;
+  background: linear-gradient(45deg, #667eea, #764ba2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.text-mirror-input {
+  width: 90%;
+  padding: 1rem 1.5rem;
+  border: none;
+  border-radius: 15px;
+  font-size: 1.1rem;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  outline: none;
+  margin-bottom: 1.5rem;
+  border: 2px solid transparent;
+}
+
+.text-mirror-input:focus {
+  background: rgba(255, 255, 255, 1);
+  box-shadow: 0 0 20px rgba(168, 237, 234, 0.5);
+  transform: translateY(-2px);
+  border-color: #a8edea;
+}
+
+.text-mirror-input::placeholder {
+  color: #666;
+  font-style: italic;
+}
+
+.mirror-results {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.mirror-result {
+  background: rgba(255, 255, 255, 0.6);
+  padding: 1.2rem 1.5rem;
+  border-radius: 15px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  transition: all 0.3s ease;
+}
+
+.mirror-result:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.mirror-label {
+  color: #667eea;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.mirror-text {
+  color: #333;
+  font-size: 1.2rem;
+  font-weight: 700;
+  word-break: break-word;
+}
+
+.mirror-count {
+  color: #764ba2;
+  font-size: 1.3rem;
+  font-weight: 800;
+}
